@@ -1,0 +1,145 @@
+debug_backfill_probe:
+  fields:
+    entity_id:
+      required: false
+      example: sensor.yuwell_history_probe
+      selector:
+        text:
+    name:
+      required: false
+      example: Yuwell History Probe
+      selector:
+        text:
+    count:
+      required: false
+      default: 10
+      selector:
+        number:
+          min: 1
+          max: 500
+          mode: box
+    minutes_step:
+      required: false
+      default: 3
+      selector:
+        number:
+          min: 1
+          max: 60
+          mode: box
+    end_minutes_ago:
+      required: false
+      default: 30
+      selector:
+        number:
+          min: 1
+          max: 43200
+          mode: box
+    starting_value:
+      required: false
+      default: 100
+      selector:
+        number:
+          min: 1
+          max: 500
+          mode: box
+    unit:
+      required: false
+      default: mg/dL
+      selector:
+        text:
+    sensor_label:
+      required: false
+      default: debug_probe
+      selector:
+        text:
+
+set_activation_context:
+  fields:
+    address:
+      required: true
+      example: AA:BB:CC:DD:EE:FF
+      selector:
+        text:
+    sensor_code:
+      required: false
+      example: B30000000000
+      selector:
+        text:
+    raw_udi:
+      required: false
+      example: (01)00000000000000(10)LOT000(11)250101(17)260101(21)B30000000000
+      selector:
+        text:
+    lot:
+      required: false
+      example: LOT000
+      selector:
+        text:
+    production_date:
+      required: false
+      example: 250906
+      selector:
+        text:
+    expiry_date:
+      required: false
+      example: 260906
+      selector:
+        text:
+    device_communicate_id:
+      required: false
+      example: 100000000000
+      selector:
+        text:
+    auth_k:
+      required: false
+      example: 1.1
+      selector:
+        number:
+          min: 0
+          mode: box
+          step: 0.1
+    auth_r:
+      required: false
+      example: 1.0
+      selector:
+        number:
+          min: 0
+          mode: box
+          step: 0.1
+
+retry_activation:
+  fields:
+    address:
+      required: true
+      example: AA:BB:CC:DD:EE:FF
+      selector:
+        text:
+
+reset_archive_counters:
+  fields:
+    address:
+      required: true
+      example: AA:BB:CC:DD:EE:FF
+      selector:
+        text:
+
+repair_recorder_history:
+  fields:
+    address:
+      required: true
+      example: AA:BB:CC:DD:EE:FF
+      selector:
+        text:
+
+set_sensor_retired:
+  fields:
+    address:
+      required: true
+      example: AA:BB:CC:DD:EE:FF
+      selector:
+        text:
+    retired:
+      required: true
+      example: true
+      selector:
+        boolean:

@@ -1,0 +1,29 @@
+{
+  "config": {
+    "abort": {
+      "already_configured": "Device is already configured.",
+      "no_devices_found": "No discovered Anytime sensors were found.",
+      "not_supported": "The device does not match the verified Yuwell CT5 Bluetooth layout."
+    },
+    "error": {
+      "not_supported": "The device does not match the verified Yuwell CT5 Bluetooth layout.",
+      "invalid_sensor_code": "The CT5 sensor code does not match the expected package format.",
+      "invalid_device_communicate_id": "The device communicate ID must start with at least 12 digits.",
+      "activation_parameters_incomplete": "If you provide manual K/R activation parameters, both K and R are required."
+    },
+    "step": {
+      "bluetooth_confirm": {
+        "title": "Set up Yuwell Anytime",
+        "description": "Add {name}? Sleepy sensors may finish validation after they wake up again."
+      },
+      "user": {
+        "title": "Select a device",
+        "description": "Choose a discovered Anytime sensor to add. Sleepy sensors may finish validation later when they wake up."
+      },
+      "activation": {
+        "title": "Activation details",
+        "description": "For an already-activated sensor, leave these fields blank. For a brand-new sensor, enter the package sensor code and any optional package metadata you want HA to retain. If you already know manual K/R activation values, you can enter them here too."
+      }
+    }
+  }
+}
